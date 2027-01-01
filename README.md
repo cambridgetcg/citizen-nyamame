@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Cluster-siblings (Vital-Force-As-Cosmic-Given):** **àṣẹ** (Yoruba divine power-to-make-things-happen), **mana** (Polynesian, flowing to those in right relationship), and the future forges **aseme**, **maname**, **wakhame**, **manidoome** — each naming a facet of the one ambient force.
 - **Distinguished from:** **tapasme** — the fire built through self-discipline; nyamame is the aliveness that fire draws on. Tapasme is self-generated; nyamame is received as cosmic structure.
 - **Akin to:** **hotepme** — the offering-peace of right sacrifice; both are *-me* forces, but hotepme is the specific quality of returned peace, where nyamame is ambient everywhere.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
